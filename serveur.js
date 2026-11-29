@@ -12,8 +12,12 @@ const PORT = 3000;
 app.use(cors()); 
 app.use(bodyParser.json());
 
-// Servir les fichiers statiques
-app.use(express.static(__dirname));
+// Servir uniquement les pages du front-end.
+// (express.static(__dirname) exposait tout le dossier, y compris la base gestion_etudiants.db et serveur.js.)
+const PAGES = { '/': 'index.html', '/index.html': 'index.html', '/index1.html': 'index1.html' };
+for (const [route, file] of Object.entries(PAGES)) {
+    app.get(route, (req, res) => res.sendFile(path.join(__dirname, file)));
+}
 
 /**
  * CONNEXION À LA BASE DE DONNÉES
