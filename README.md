@@ -10,7 +10,7 @@ Frontend : HTML5, CSS3 (Variables natives), JavaScript (Vanilla ES6).
 
 Backend : Node.js avec le framework Express.
 
-Base de données : SQL (MySQL/PostgreSQL/SQLite) pour une gestion relationnelle robuste.
+Base de données : SQLite (fichier `gestion_etudiants.db`, tables créées automatiquement au démarrage).
 
 API : RESTful API pour la communication entre le client et le serveur.
 
@@ -75,3 +75,29 @@ Adaptabilité : Design "Mobile-First" entièrement responsive.
 📄 Licence
 
 Ce projet est distribué sous licence propriétaire pour un usage administratif interne.
+
+## 🚀 Lancer le projet
+
+Prérequis : Node.js 18 ou plus récent.
+
+```bash
+npm install
+npm start
+```
+
+Puis ouvrir http://localhost:3000.
+
+## 📡 API REST
+
+| Méthode | Route | Description |
+|---|---|---|
+| GET | `/api/stats` | Statistiques du tableau de bord |
+| GET / POST | `/api/etudiants` | Lister / inscrire des étudiants |
+| DELETE | `/api/etudiants/:id` | Supprimer un étudiant |
+| GET / POST | `/api/filieres` | Lister / créer des filières |
+| DELETE | `/api/filieres/:id` | Supprimer une filière |
+| GET / POST | `/api/annees` | Lister / créer des années académiques |
+| DELETE | `/api/annees/:id` | Supprimer une année |
+| GET / POST | `/api/settings` | Paramètres de l'université |
+| GET | `/api/maintenance/export-csv` | Export CSV des étudiants |
+
