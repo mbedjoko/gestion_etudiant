@@ -4,7 +4,7 @@
 
 Scolarité Pro est une application de gestion académique complète utilisant une architecture client-serveur. Elle permet de centraliser les données des étudiants, des filières et des cycles universitaires avec une persistance des données via SQL.
 
-🛠️ Stack Technique
+Stack Technique
 
 Frontend : HTML5, CSS3 (Variables natives), JavaScript (Vanilla ES6).
 
@@ -14,7 +14,7 @@ Base de données : SQL (MySQL/PostgreSQL/SQLite) pour une gestion relationnelle 
 
 API : RESTful API pour la communication entre le client et le serveur.
 
-🚀 Fonctionnalités principales
+Fonctionnalités principales
 
 Tableau de Bord : Statistiques dynamiques calculées en temps réel via des requêtes SQL.
 
@@ -26,7 +26,7 @@ Gestion des Filières & Années : CRUD complet (Création, Lecture, Mise à jour
 
 Maintenance : Exportation des données au format CSV et système de sauvegarde.
 
-🔍 Zoom sur la Recherche Dynamique
+Zoom sur la Recherche Dynamique
 
 L'interface utilise une logique de filtrage instantanée :
 
@@ -36,7 +36,7 @@ Avantage : L'utilisateur voit les résultats s'affiner dès la première lettre 
 
 Performance : Filtrage direct sur le DOM pour une réactivité maximale après le chargement initial des données.
 
-📦 Installation et Configuration
+Installation et Configuration
 
 1. Prérequis
 
@@ -64,7 +64,7 @@ node server.js
 
 Ouvrez le fichier index.html dans votre navigateur ou servez-le via un serveur statique.
 
-🎨 Design & UI
+Design & UI
 
 Modernité : Interface épurée avec la police Inter et des icônes SVG.
 
@@ -72,6 +72,6 @@ UX : Feedback visuel immédiat via un système de notifications (Alerts) intégr
 
 Adaptabilité : Design "Mobile-First" entièrement responsive.
 
-📄 Licence
+Licence
 
 Ce projet est distribué sous licence propriétaire pour un usage administratif interne.
